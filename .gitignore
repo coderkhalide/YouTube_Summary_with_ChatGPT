@@ -6,7 +6,6 @@ dist/
 # IntelliJ
 .idea
 # VS Code
-.vscode
 
 # npm
 package-lock.json
@@ -77,8 +76,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -86,3 +83,4 @@ typings/
 
 # XCode
 UserInterfaceState.xcuserstate
+config.bat
