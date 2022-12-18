@@ -5,8 +5,8 @@
   "main": "background.js",
   "scripts": {
     "clean": "rimraf dist/*",
-    "build": "npm run clean && webpack",
-    "build-release": "npm run clean && NODE_ENV=production webpack",
+    "build": "node init && npm run clean && webpack",
+    "build-release": "node init && npm run clean && NODE_ENV=production webpack",
     "test": "NODE_OPTIONS=--experimental-vm-modules npx jest"
   },
   "repository": {
